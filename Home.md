@@ -1,3 +1,8 @@
+## Download
+
+* [Windows 64-bit](https://github.com/Skipperro/PC-Stresser/releases/download/0.1/PC-Stresser-Win64.zip)
+* [Linux 64-bit](https://github.com/Skipperro/PC-Stresser/releases/download/0.1/PC-Stresser-Linux64.zip)
+
 ## What is PC-Stresser?
 ![](https://github.com/Skipperro/PC-Stresser/blob/master/wiki/preview.gif)
 
@@ -12,8 +17,3 @@ To achieve this PC-Stresser renders a simple 3D scene in variable resolution - i
 This way a single app can load both components to 100% and it will always find the parameters optimal for a given PC.
 
 ![](https://github.com/Skipperro/PC-Stresser/blob/master/wiki/load.png)
-
-## Download
-
-* Windows 64-bit (coming soon)
-* Linux 64-bit (coming soon)
